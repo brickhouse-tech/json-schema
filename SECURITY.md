@@ -1,11 +1,5 @@
 # Security Policy
 
-## Supported Versions
+This fork is archived and unsupported. No versions receive security updates.
 
-| Version | Supported          |
-| ------- | ------------------ |
-| 0.4.x   | :white_check_mark: |
-
-## Reporting a Vulnerability
-
-Please report security vulnerabilities to kriszyp@gmail.com.
+Use upstream [`json-schema@^0.4.0`](https://www.npmjs.com/package/json-schema) and report vulnerabilities to the upstream project at https://github.com/kriszyp/json-schema.
